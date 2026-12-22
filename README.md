@@ -2,6 +2,14 @@
 
 GestureX is an ESP32-based wearable prototype that reads finger-flex and motion sensors, sends gesture data over Bluetooth Classic, and maps selected finger patterns to home-automation relay actions. The firmware also includes emergency/help gesture messages and a basic accelerometer-threshold fall event.
 
+![GestureX workflow. Wearable inputs to ESP32 firmware to Outputs](docs/workflow.svg)
+
+## Try two opposite gestures
+
+With the motor disconnected, watch the relay indicator and Bluetooth output. Form `0 0 1 1` in the documented finger order, then `1 1 0 0`. The motor relay should switch on, then off.
+
+**Verification** — These are expected outputs from the [gesture rules](#gesture-logic). To measure repeatability, record ten attempts per pattern and count missed or unintended switches.
+
 ## Project at a Glance
 
 - **Controller:** ESP32
